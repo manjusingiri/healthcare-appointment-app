@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>HealthCare App</title>
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <h1>HealthCare+</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#services">Services</a>
+      <a href="#doctors">Doctors</a>
+      <a href="#appointment">Appointment</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h2>Your Health, Our Priority</h2>
+    <p>Book appointments and manage your health easily</p>
+    <button onclick="showMessage()">Book Appointment</button>
+  </section>
+
+  <!-- Services -->
+  <section id="services">
+    <h2>Our Services</h2>
+    <div class="cards">
+      <div class="card">Doctor Consultation</div>
+      <div class="card">Health Checkups</div>
+      <div class="card">Online Pharmacy</div>
+    </div>
+  </section>
+
+  <!-- Doctors -->
+  <section id="doctors">
+    <h2>Our Doctors</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Dr. Sharma</h3>
+        <p>Cardiologist</p>
+      </div>
+      <div class="card">
+        <h3>Dr. Priya</h3>
+        <p>Dermatologist</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Appointment -->
+  <section id="appointment">
+    <p id="output"></p>
+    <h2>Book Appointment</h2>
+    <input id="name" type="text" placeholder="Your Name">
+    <input id="date" type="date">
+    <br>
+    <button onclick="bookAppointment()">Book</button>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <input type="text" placeholder="Your Name">
+    <input type="email" placeholder="Email">
+    <br>
+    <button onclick="submitForm()">Submit</button>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
